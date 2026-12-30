@@ -3,7 +3,7 @@
 **Assistant Lecturer in AI, computer vision and extended reality**
 New Era University College, Kajang, Selangor, Malaysia
 
-[Interactive CV](https://<your-username>.github.io/<repo>/) · [PDF CV](Lee_Jia_Khang_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/alvin-khang-90154a191/) · [Email](mailto:jiakhang99@gmail.com)
+[Interactive CV](https://<your-username>.github.io/<repo>/) · [PDF CV](Lee_Jia_Khang_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/alvin-khang-90154a191/) · [Email](mailto:jiakhang.lee@newera.edu.my)
 
 ## About
 
@@ -38,6 +38,6 @@ The CV is plain HTML, CSS and JavaScript with no frameworks or build step. It ha
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/alvin-khang-90154a191/) · [jiakhang99@gmail.com](mailto:jiakhang99@gmail.com) · Kajang, Selangor, Malaysia
+[LinkedIn](https://www.linkedin.com/in/alvin-khang-90154a191/) · [jiakhang.lee@newera.edu.my](mailto:jiakhang.lee@newera.edu.my) · Kajang, Selangor, Malaysia
 
 © 2026 Lee Jia Khang. All rights reserved.
